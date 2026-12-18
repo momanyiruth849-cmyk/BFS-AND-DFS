@@ -1,4 +1,3 @@
-// BFS and DFS graph traversal in C++
 // BFS: level by level, uses a queue.
 // DFS: deep first, then backtrack, uses recursion (or a stack).
 // Both run in O(V + E) time.
